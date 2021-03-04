@@ -1,1 +1,8 @@
-Welcome to the nvim wiki!
+# My Neovim configuration
+
+## Keybinds
+
+### Telescope
+MODE | BIND | FUNCTION
+-----|------|---------
+N    |      |
