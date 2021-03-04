@@ -2,7 +2,9 @@
 
 ## Keybinds
 
+<l> = Leader key
+
 ### Telescope
-MODE | BIND | FUNCTION
------|------|---------
-N    |      |
+MODE | BIND    | FUNCTION
+-----|---------|---------
+N    | <l>ff   | Find file
